@@ -1,9 +1,9 @@
 module.exports = function (config) {
   var targets = {
-    'phantomjs': ['PhantomJS']
+    'chrome': ['ChromeHeadless']
   };
 
-  var browsers = targets[process.env.TARGET || 'phantomjs'];
+  var browsers = targets[process.env.TARGET || 'chrome'];
   if (process.env.BROWSERS) {
     browsers = process.env.BROWSERS.split(',');
   }
